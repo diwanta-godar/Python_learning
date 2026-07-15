@@ -68,3 +68,94 @@ print(my_list)
 data=[10,30,50,60,30,30]
 print(data.count(10))
 print(data)
+
+
+
+#difference between pop and remove
+#| `pop()`                                                | `remove()`                                                |
+#| ------------------------------------------------------ | --------------------------------------------------------- |
+#| Removes an element by **index**.                       | Removes an element by **value**.                          |
+#| Returns the removed element.                           | Does **not** return the removed element (returns `None`). |
+#| If no index is given, it removes the **last** element. | You must specify the value to remove.                     |
+#| Raises **IndexError** if the index is out of range.    | Raises **ValueError** if the value is not found.          |
+
+
+
+
+#sort 
+#Sorts the list in ascending order by default.
+
+data = [10,30,50,60,30,30]
+data.sort()
+print(data)
+
+#reversal
+#Reverses the order of the elements in the list.
+
+data.reverse()
+print(data)
+
+
+#copy
+#Creates a shallow copy of the list.
+data1= data.copy()
+print(data1)
+
+
+lst= [[1,2,3,4],[5,6,7]]
+lst1 = lst
+print(lst)
+print(lst1)
+
+lst3 = [[1,2,3], [4,5,6]]
+lst4 = lst3.copy()
+
+lst3[1][1] = 100
+print("original")
+print(lst3)
+print("copy")
+print(lst4)
+
+
+import copy
+lst5 = [[1,2,3], [4,5,6]]
+lst6 = copy.deepcopy(lst5)
+lst5[1][2] = 100
+print("orignal")
+print(lst5)
+print("copy")
+print(lst6)
+
+
+
+data_new = [1,2,3,4,5]
+data_new.append(6)
+print(data_new)
+
+
+
+data_new.append(7)
+print(data_new)
+
+
+data_new.pop()
+print(data_new)
+
+
+data = []
+print(data)
+
+a = input("Enter a name:")
+data.append(a)
+print(data)
+
+b = input("Enter a address:")
+data.append(b)
+print(data)
+
+
+data.pop()
+print(data)
+
+data.pop()
+print(data)
